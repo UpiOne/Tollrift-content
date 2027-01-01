@@ -1,0 +1,9 @@
+# Какой контент получают игроки этой сборки. Меняется только окном «Echofall/Контент» в Unity: файл подписан, правку руками игра не примет.
+for = 48-test
+stamp = 1798836431
+content = 20270101-2055
+base = https://github.com/UpiOne/Tollrift-content/releases/download/content-48/
+manifest = d5e481d4de31a56a2b58e2f3915b9a9e46ad0fd952027f883901fb832f3c0117
+catalog = 180e55a2cf28ca1a048189a12ce4e4bfd4251d2ff4a5b518920d22cbcfee3e92
+percent = 100
+sign = mCTmnSgBhUxkOTjgczapX9QU77Ph1iVQd+2oR3kA30JJUDodcl6ZHyiz1QEGvohnmWU1Uy4Bji+2RZId1ssAaw9h2b+WT3W9+XkOMrC5n0C8vpvPwEgzNtskiTy155sgYi1NLqwpXxJaXlGYzVR5pQW7jvV4GqtQ8ZSzYc1dzwF/S1JFy18PguFyU8nmvklIdNLWF3AIePxoQbQR+xywuWLqsRtCrip7wBpYbkaMK/5SwHHu6qNLJhbtS4uBSgganbG3r57OF5MqQQbtjCIgMsz+wgH3lx56nlUMUYz3+U3ctdDiOs0aXYAr9TFcm1TdczLaQ5yjwK1ytF+GwDhr9jpbtSiM4+fa+OD2tPpkiFbEgQ6zI/Vuj677onD0DRaaHAgm0Mf0rW7EQKa0dKY9G0wXkhF/O0MZH9Dqed7zgiG9Gq4rWaQv2w6WWX5+wR4b4E77zU1pDn8dEIAIaq0vWYA0zeqC+ruD6qOWfkJYxoYey0IUuj8cNdo7xQ063fzx
